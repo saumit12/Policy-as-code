@@ -4,10 +4,10 @@ import data.policies.s3.s3_02_encryption
 
 test_bucket_encrypted {
   input := {"name": "encrypted-bucket", "encrypted": true}
-  not policies.s3.s3_02_encryption.deny with input as input
+  count(policies.s3.s3_02_encryption.deny) == 0 with input as input
 }
 
 test_bucket_not_encrypted {
   input := {"name": "unencrypted-bucket", "encrypted": false}
-  policies.s3.s3_02_encryption.deny with input as input
+  count(policies.s3.s3_02_encryption.deny) > 0 with input as input
 }

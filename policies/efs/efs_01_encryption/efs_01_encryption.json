@@ -1,0 +1,9 @@
+{
+  "id": "EFS_01_ENCRYPTION",
+  "title": "EFS file systems must be encrypted",
+  "description": "Ensure Amazon EFS file systems have encryption enabled.",
+  "severity": "medium",
+  "provider": "aws",
+  "category": "efs",
+  "enabled": true
+}
