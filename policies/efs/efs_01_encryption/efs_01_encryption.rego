@@ -2,7 +2,7 @@ package policies.efs.efs_01_encryption
 
 default deny = false
 
-deny[msg] {
+deny contains msg if {
   not input.encrypted
-  msg = sprintf("EFS filesystem '%s' is not encrypted", [input.file_system_id])
+  msg := sprintf("EFS file system '%s' is not encrypted", [input.name])
 }
