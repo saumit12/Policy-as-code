@@ -1,0 +1,9 @@
+{
+  "id": "CLOUDWATCH_01_ALARMS",
+  "title": "CloudWatch alarms must be enabled",
+  "description": "Ensure Amazon CloudWatch alarms are configured for monitored resources.",
+  "severity": "medium",
+  "provider": "aws",
+  "category": "cloudwatch",
+  "enabled": true
+}

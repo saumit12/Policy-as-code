@@ -1,0 +1,9 @@
+{
+  "id": "LAMBDA_01_VPC",
+  "title": "Lambda functions must be configured in a VPC",
+  "description": "Ensure AWS Lambda functions are deployed inside a VPC when required.",
+  "severity": "medium",
+  "provider": "aws",
+  "category": "lambda",
+  "enabled": true
+}

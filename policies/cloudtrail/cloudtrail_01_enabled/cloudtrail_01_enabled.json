@@ -1,0 +1,9 @@
+{
+  "id": "CLOUDTRAIL_01_ENABLED",
+  "title": "CloudTrail must be enabled",
+  "description": "Ensure AWS CloudTrail is enabled in the account.",
+  "severity": "high",
+  "provider": "aws",
+  "category": "cloudtrail",
+  "enabled": true
+}

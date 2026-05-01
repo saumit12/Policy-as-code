@@ -1,0 +1,9 @@
+{
+  "id": "ELASTICACHE_01_ENCRYPTION",
+  "title": "ElastiCache clusters must be encrypted at rest",
+  "description": "Ensure Amazon ElastiCache clusters use encryption at rest.",
+  "severity": "medium",
+  "provider": "aws",
+  "category": "elasticache",
+  "enabled": true
+}

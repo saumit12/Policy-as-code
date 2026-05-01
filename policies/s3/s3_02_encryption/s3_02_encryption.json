@@ -1,0 +1,9 @@
+{
+  "id": "S3_02_ENCRYPTION",
+  "title": "S3 buckets must be encrypted",
+  "description": "Ensure Amazon S3 buckets are encrypted at rest.",
+  "severity": "high",
+  "provider": "aws",
+  "category": "s3",
+  "enabled": true
+}

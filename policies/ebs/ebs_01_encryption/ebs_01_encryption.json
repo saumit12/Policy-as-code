@@ -1,0 +1,9 @@
+{
+  "id": "EBS_01_ENCRYPTION",
+  "title": "EBS volumes must be encrypted",
+  "description": "Ensure Amazon EBS volumes are encrypted at rest.",
+  "severity": "high",
+  "provider": "aws",
+  "category": "ebs",
+  "enabled": true
+}

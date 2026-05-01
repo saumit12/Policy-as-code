@@ -1,0 +1,13 @@
+package policies.s3.s3_01_iam_test
+
+import data.policies.s3.s3_01_iam
+
+test_bucket_with_iam_role {
+  input := {"name": "prod-bucket", "iam_role_attached": true}
+  not policies.s3.s3_01_iam.deny with input as input
+}
+
+test_bucket_without_iam_role {
+  input := {"name": "dev-bucket", "iam_role_attached": false}
+  policies.s3.s3_01_iam.deny with input as input
+}

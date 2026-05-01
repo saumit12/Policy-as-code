@@ -1,0 +1,9 @@
+{
+  "id": "RDS_01_ENCRYPTION",
+  "title": "RDS instances must use storage encryption",
+  "description": "Ensure AWS RDS instances have storage encryption enabled.",
+  "severity": "high",
+  "provider": "aws",
+  "category": "rds",
+  "enabled": true
+}

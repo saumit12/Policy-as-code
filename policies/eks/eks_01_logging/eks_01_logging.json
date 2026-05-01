@@ -1,0 +1,9 @@
+{
+  "id": "EKS_01_LOGGING",
+  "title": "EKS clusters must have control plane logging enabled",
+  "description": "Ensure Amazon EKS clusters enable control plane logging.",
+  "severity": "medium",
+  "provider": "aws",
+  "category": "eks",
+  "enabled": true
+}

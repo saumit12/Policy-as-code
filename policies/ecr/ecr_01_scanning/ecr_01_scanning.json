@@ -1,0 +1,9 @@
+{
+  "id": "ECR_01_SCANNING",
+  "title": "ECR repositories must enable image scanning",
+  "description": "Ensure Amazon ECR repositories have image scanning enabled.",
+  "severity": "medium",
+  "provider": "aws",
+  "category": "ecr",
+  "enabled": true
+}

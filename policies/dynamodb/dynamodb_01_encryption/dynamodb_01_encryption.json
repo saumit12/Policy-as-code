@@ -1,0 +1,9 @@
+{
+  "id": "DYNAMODB_01_ENCRYPTION",
+  "title": "DynamoDB tables must be encrypted",
+  "description": "Ensure Amazon DynamoDB tables have encryption enabled.",
+  "severity": "medium",
+  "provider": "aws",
+  "category": "dynamodb",
+  "enabled": true
+}

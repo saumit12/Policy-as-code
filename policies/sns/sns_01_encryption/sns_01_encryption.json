@@ -1,0 +1,9 @@
+{
+  "id": "SNS_01_ENCRYPTION",
+  "title": "SNS topics must be encrypted",
+  "description": "Ensure Amazon SNS topics use encryption at rest.",
+  "severity": "medium",
+  "provider": "aws",
+  "category": "sns",
+  "enabled": true
+}

@@ -1,0 +1,9 @@
+{
+  "id": "VPC_01_FLOW_LOGS",
+  "title": "VPCs must have flow logs enabled",
+  "description": "Ensure AWS VPCs are configured with flow logs.",
+  "severity": "medium",
+  "provider": "aws",
+  "category": "vpc",
+  "enabled": true
+}

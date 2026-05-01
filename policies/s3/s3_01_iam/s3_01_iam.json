@@ -1,0 +1,9 @@
+{
+  "id": "S3_01_IAM",
+  "title": "S3 buckets must have IAM role association",
+  "description": "Ensure Amazon S3 buckets are associated with an IAM role before they are used.",
+  "severity": "medium",
+  "provider": "aws",
+  "category": "s3",
+  "enabled": true
+}

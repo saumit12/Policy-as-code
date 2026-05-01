@@ -1,0 +1,9 @@
+{
+  "id": "SQS_01_ENCRYPTION",
+  "title": "SQS queues must be encrypted",
+  "description": "Ensure Amazon SQS queues are configured with encryption.",
+  "severity": "medium",
+  "provider": "aws",
+  "category": "sqs",
+  "enabled": true
+}

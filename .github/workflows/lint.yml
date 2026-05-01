@@ -1,0 +1,24 @@
+name: Rego formatting and linting
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+
+jobs:
+  lint:
+    name: Format and validate Rego
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install OPA
+        run: |
+          sudo curl -L -o /usr/local/bin/opa https://openpolicyagent.org/downloads/latest/opa_linux_amd64
+          sudo chmod +x /usr/local/bin/opa
+      - name: Format Rego files
+        run: |
+          find . -type f -name '*.rego' -print0 | xargs -0 opa fmt -w
+      - name: Parse Rego files
+        run: |
+          find . -type f -name '*.rego' -print0 | xargs -0 opa parse

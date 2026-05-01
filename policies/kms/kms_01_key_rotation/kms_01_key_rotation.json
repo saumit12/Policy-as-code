@@ -1,0 +1,9 @@
+{
+  "id": "KMS_01_KEY_ROTATION",
+  "title": "KMS keys must have automatic key rotation enabled",
+  "description": "Ensure AWS KMS keys have automatic rotation enabled.",
+  "severity": "medium",
+  "provider": "aws",
+  "category": "kms",
+  "enabled": true
+}
