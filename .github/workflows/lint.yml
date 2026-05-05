@@ -16,7 +16,7 @@ jobs:
         run: |
           OPA_VERSION="0.66.0"
           OPA_URL="https://github.com/open-policy-agent/opa/releases/download/v${OPA_VERSION}/opa_linux_amd64"
-          OPA_SHA256="366ca4d2f41b92a1f93b2f1eef86c5ccfb8e96ab63e5de0e37f5d33cdf59fb16"
+          OPA_SHA256="1c87a034c886037dbf17c86e88edf8d7f0b434aec1c84ebb68780257f72bc744"
           sudo curl -L -o /usr/local/bin/opa "${OPA_URL}"
           echo "${OPA_SHA256} /usr/local/bin/opa" | sha256sum -c || exit 1
           sudo chmod +x /usr/local/bin/opa
