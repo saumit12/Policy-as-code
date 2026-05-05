@@ -14,8 +14,13 @@ jobs:
       - uses: actions/checkout@v4.1.0
       - name: Install OPA
         run: |
-          sudo curl -L -o /usr/local/bin/opa https://openpolicyagent.org/downloads/latest/opa_linux_amd64
+          OPA_VERSION="0.66.0"
+          OPA_URL="https://cdn.openpolicyagent.org/releases/v${OPA_VERSION}/opa_linux_amd64"
+          OPA_SHA256="366ca4d2f41b92a1f93b2f1eef86c5ccfb8e96ab63e5de0e37f5d33cdf59fb16"
+          sudo curl -L -o /usr/local/bin/opa "${OPA_URL}"
+          echo "${OPA_SHA256} /usr/local/bin/opa" | sha256sum -c || exit 1
           sudo chmod +x /usr/local/bin/opa
+          opa version
       - name: Format Rego files
         run: |
           find . -type f -name '*.rego' -print0 | xargs -0 opa fmt -w

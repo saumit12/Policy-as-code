@@ -1,0 +1,18 @@
+# CODEOWNERS file for Policy-as-Code repository
+# https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+
+# Root-level files
+/LICENSE @saumit12
+/SECURITY.md @saumit12
+/CODE_OF_CONDUCT.md @saumit12
+/README.md @saumit12
+
+# Policies require review by maintainers
+/policies/ @saumit12
+
+# GitHub Actions workflows require careful review
+.github/workflows/ @saumit12
+
+# Build and validation tooling
+/scripts/ @saumit12
+/Makefile @saumit12
